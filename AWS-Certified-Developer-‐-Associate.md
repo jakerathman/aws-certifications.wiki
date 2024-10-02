@@ -5,7 +5,7 @@ The AWS Certified Developer - Associate exam focuses on your ability to build, d
 * [Lambda functions](/jakerathman/aws-certifications/wiki/Lambda-Functions)
 * [API Gateway](/jakerathman/aws-certifications/wiki/API-Gateway)
 * [DynamoDB](/jakerathman/aws-certifications/wiki/DynamoDB)
-* S3
+* [S3](/jakerathman/aws-certifications/wiki/S3)
 * SNS and SQS
 * Testing and debugging
 
@@ -14,10 +14,10 @@ The AWS Certified Developer - Associate exam focuses on your ability to build, d
 #### Foundation Building:
 * **AWS Fundamentals:** Review core AWS concepts like EC2, S3, and VPC.
 * **Serverless Architecture:** Understand the benefits and challenges of serverless computing.
-* **SAM:** Learn how to define and manage serverless applications using SAM.
+* **[SAM:](/jakerathman/aws-certifications/wiki/Serverless-Application-Model-(SAM))** Learn how to define and manage serverless applications using SAM.
 
 #### Core Services:
-* **Lambda:** Deep dive into Lambda functions, including triggers, execution environments, and best practices.
+* **[Lambda:](/jakerathman/aws-certifications/wiki/Lambda-Functions)** Deep dive into Lambda functions, including triggers, execution environments, and best practices.
 * **API Gateway:** Explore how to create and manage RESTful APIs using API Gateway.
 * **DynamoDB:** Learn about NoSQL databases, including data modeling, indexing, and querying with DynamoDB.
 * **S3:** Understand S3 storage options, access control, and lifecycle management.
