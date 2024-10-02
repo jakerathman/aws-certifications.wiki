@@ -6,8 +6,8 @@ The AWS Certified Developer - Associate exam focuses on your ability to build, d
 * [API Gateway](/jakerathman/aws-certifications/wiki/API-Gateway)
 * [DynamoDB](/jakerathman/aws-certifications/wiki/DynamoDB)
 * [S3](/jakerathman/aws-certifications/wiki/S3)
-* SNS and SQS
-* Testing and debugging
+* [SNS and SQS](/jakerathman/aws-certifications/wiki/SNS-and-SQS)
+* [Testing and debugging](#testing-and-debugging)
 
 ### Detailed Study Plan
 
@@ -18,10 +18,10 @@ The AWS Certified Developer - Associate exam focuses on your ability to build, d
 
 #### Core Services:
 * **[Lambda:](/jakerathman/aws-certifications/wiki/Lambda-Functions)** Deep dive into Lambda functions, including triggers, execution environments, and best practices.
-* **API Gateway:** Explore how to create and manage RESTful APIs using API Gateway.
-* **DynamoDB:** Learn about NoSQL databases, including data modeling, indexing, and querying with DynamoDB.
-* **S3:** Understand S3 storage options, access control, and lifecycle management.
-* **SNS and SQS:** Learn how to use SNS for notifications and SQS for message queuing.
+* **[API Gateway:](/jakerathman/aws-certifications/wiki/API-Gateway)** Explore how to create and manage RESTful APIs using API Gateway.
+* **[DynamoDB:](/jakerathman/aws-certifications/wiki/DynamoDB)** Learn about NoSQL databases, including data modeling, indexing, and querying with DynamoDB.
+* **[S3:](/jakerathman/aws-certifications/wiki/S3)** Understand S3 storage options, access control, and lifecycle management.
+* **[SNS and SQS:(/jakerathman/aws-certifications/wiki/SNS-and-SQS)** Learn how to use SNS for notifications and SQS for message queuing.
 
 #### Testing and Debugging:
 * **Unit Testing:** Write and execute unit tests for Lambda functions.
