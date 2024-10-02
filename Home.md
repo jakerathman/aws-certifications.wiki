@@ -8,7 +8,7 @@
 
 Based on the common needs of software developers, here are some popular certifications to consider:
 
-* **AWS Certified Developer - Associate:** This certification validates your ability to build, deploy, and maintain serverless applications on AWS.
+* **[AWS Certified Developer - Associate](/certification/aws-certified-developer):** This certification validates your ability to build, deploy, and maintain serverless applications on AWS.
 * **AWS Certified Solutions Architect - Associate:** This certification focuses on designing scalable, reliable, and cost-effective cloud architectures.
 
 **Certification Preparation Plan**
