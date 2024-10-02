@@ -2,7 +2,7 @@
 The AWS Certified Developer - Associate exam focuses on your ability to build, deploy, and maintain serverless applications on AWS. It covers topics like:
 
 * [Serverless Application Model (SAM)](/jakerathman/aws-certifications/wiki/Serverless-Application-Model-(SAM))
-* Lambda functions
+* [Lambda functions](/jakerathman/aws-certifications/wiki/Lambda-Functions)
 * API Gateway
 * DynamoDB
 * S3
